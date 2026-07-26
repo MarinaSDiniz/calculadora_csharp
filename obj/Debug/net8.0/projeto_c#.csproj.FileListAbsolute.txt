@@ -1,0 +1,15 @@
+C:\Users\Marina\OneDrive\Imagens\Documentos\projeto_c#\bin\Debug\net8.0\projeto_c#.exe
+C:\Users\Marina\OneDrive\Imagens\Documentos\projeto_c#\bin\Debug\net8.0\projeto_c#.deps.json
+C:\Users\Marina\OneDrive\Imagens\Documentos\projeto_c#\bin\Debug\net8.0\projeto_c#.runtimeconfig.json
+C:\Users\Marina\OneDrive\Imagens\Documentos\projeto_c#\bin\Debug\net8.0\projeto_c#.dll
+C:\Users\Marina\OneDrive\Imagens\Documentos\projeto_c#\bin\Debug\net8.0\projeto_c#.pdb
+C:\Users\Marina\OneDrive\Imagens\Documentos\projeto_c#\obj\Debug\net8.0\projeto_c#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Marina\OneDrive\Imagens\Documentos\projeto_c#\obj\Debug\net8.0\projeto_c#.AssemblyInfoInputs.cache
+C:\Users\Marina\OneDrive\Imagens\Documentos\projeto_c#\obj\Debug\net8.0\projeto_c#.AssemblyInfo.cs
+C:\Users\Marina\OneDrive\Imagens\Documentos\projeto_c#\obj\Debug\net8.0\projeto_c#.csproj.CoreCompileInputs.cache
+C:\Users\Marina\OneDrive\Imagens\Documentos\projeto_c#\obj\Debug\net8.0\projeto_c#.sourcelink.json
+C:\Users\Marina\OneDrive\Imagens\Documentos\projeto_c#\obj\Debug\net8.0\projeto_c#.dll
+C:\Users\Marina\OneDrive\Imagens\Documentos\projeto_c#\obj\Debug\net8.0\refint\projeto_c#.dll
+C:\Users\Marina\OneDrive\Imagens\Documentos\projeto_c#\obj\Debug\net8.0\projeto_c#.pdb
+C:\Users\Marina\OneDrive\Imagens\Documentos\projeto_c#\obj\Debug\net8.0\projeto_c#.genruntimeconfig.cache
+C:\Users\Marina\OneDrive\Imagens\Documentos\projeto_c#\obj\Debug\net8.0\ref\projeto_c#.dll
